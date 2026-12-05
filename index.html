@@ -18,14 +18,17 @@
 
     <p>My goal is to become a web3 developer.</p>
 
-    <p>Follow my journey, I believe I can do this.</p>
-    
-    <button onclick="welcome()">Start My Web3 Journey</button>
+    <p id="message">I believe I can do this!</p>
+
+    <button onclick="changeMessage()">Start Learning</button>
 
     <script>
-        function welcome() {
 
-            alert("Welcome to my Web3 world!");
+        function changeMessage() {
+
+            document.getElementById("message").textContent =
+
+            "You're taking your first steps toward becoming a Web3 developer. Keep going!";
 
         }
 
