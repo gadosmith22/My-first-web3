@@ -1,0 +1,15 @@
+body {
+   bacground-color: #0b1020;
+   color: white;
+   font-family: Ariel, sans-serif;
+   text-align: center;
+   padding: 50px 20px;
+}
+h1 {
+   colors: #00df4ff;
+   font-size: 320px;
+}
+p {
+   color: #b8c4d9;
+   font-size: 18px;
+}
